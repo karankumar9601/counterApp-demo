@@ -1,0 +1,54 @@
+.counter-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f4f4f9;
+  font-family: Arial, sans-serif;
+
+  h2 {
+    margin: 10px 0;
+    color: #333;
+  }
+
+  .button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+
+  .increment {
+    background: #28a745;
+    color: white;
+  }
+
+  .reset {
+    background: #ffc107;
+    color: #333;
+  }
+
+  .decrement {
+    background: #dc3545;
+    color: white;
+  }
+}
